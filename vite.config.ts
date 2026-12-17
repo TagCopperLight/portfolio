@@ -5,7 +5,7 @@ import { Marked, type Tokens } from "marked";
 import { defineConfig, type Plugin } from "vite";
 
 // Paths are relative to the project root.
-const SLUGS = ["orbitml", "roadia", "gripsou", "aurora", "tipe", "gravity"];
+const SLUGS = ["orbitml", "ddo", "roadia", "gripsou", "aurora", "tipe", "gravity"];
 
 // An image alone on its line becomes a figure; its title is the caption.
 const marked = new Marked({

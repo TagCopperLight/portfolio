@@ -9,6 +9,7 @@ export const fr: Record<string, string> = {
   "label.location": "LOCALISATION",
   location: "Xi'an, Chine",
   orbitml: "Correction des prédictions d'orbite d'un satellite par réseau de neurones",
+  ddo: "Prédire la meilleure répartition des photos entre six satellites",
   roadia: "Éditeur de réseau routier et simulateur de trafic en temps réel",
   gripsou: "Suivi de patrimoine et de budget auto-hébergé",
   aurora: "Moteur de rendu Vulkan pour visualiser en direct des données de debug",
@@ -21,7 +22,9 @@ export const fr: Record<string, string> = {
   "nav.next": "[SUIVANT →]",
   "label.context": "CADRE",
   "label.year": "ANNÉE",
+  "label.report": "RAPPORT",
   "orbitml.context": "Projet personnel",
+  "ddo.context": "Projet de cours, université Xidian",
   "roadia.context": "Projet de génie logiciel, ENSSAT",
   "roadia.body":
     "Éditeur et simulateur de trafic urbain permettant de modifier un réseau routier réel importé depuis OpenStreetMap, puis de mesurer l'effet des changements sur le temps de trajet et la pollution. Réalisation notamment du design de l'interface (Figma) et d'une partie importante du moteur Rust : la gestion des intersections, où les véhicules doivent respecter priorités, cédez-le-passage et feux sans collisions. Projet mené en équipe de 5 avec un processus de génie logiciel complet : planification, tests utilisateurs et documentation.",

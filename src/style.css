@@ -292,13 +292,17 @@ span.pager-next {
    and Rust (a plain gear and R, the official one blurs at 16px). */
 .stack {
   display: flex;
-  gap: 2ch;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  column-gap: 2ch;
 }
 
+/* A technology wraps as a whole, glyph and label together */
 .tech {
   display: inline-flex;
   align-items: center;
   gap: 1ch;
+  white-space: nowrap;
 }
 
 .tech svg {
@@ -327,6 +331,9 @@ span.pager-next {
 }
 .tech-sklearn {
   --tech: var(--orange);
+}
+.tech-numba {
+  --tech: #7fc8e8;
 }
 
 h2 .accent {
